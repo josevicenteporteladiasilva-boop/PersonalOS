@@ -1,0 +1,10 @@
+# Batch 004 — Registo de Fontes (2026-12-08)
+
+1. **Imagem Anexada — Tier List de Vantagens/Buffs de Vida (*BROKEN / ELITE / Solid / Minor buff / Overhyped*)**
+   - Distingue vantagens de nascença (fora do controlo) de **buffs BROKEN & ELITE altamente treináveis** (atenção longa, saber vender, sono, aprender rápido, ser difícil de envergonhar, cortar perdas, *burn rate* baixo, reputação, mentores, amigos que pensam grande) e expõe armadilhas **Overhyped** (QI alto sozinho, perfeccionismo, *lone wolf*, ser bom a discutir, *workaholic*, ter a vida toda planeada). → *Sinal Muito Alto (integrado no Pilar 3 de `KNOWLEDGE_BASE.md`)*
+2. **Imagem Anexada — r/Habits: *13 life lessons that took me 15 years to learn***
+   - Reforça básicos de energia (sono/comida/movimento > "genética"), *Spotlight Effect*, "bom o suficiente > perfeito", sistemas > motivação, **o trabalho que evitas contém o teu desbloqueio**, **a ação mata o medo ("acender a luz apaga o monstro")**, confiança praticada e paciência composta. → *Sinal Muito Alto (integrado no Pilar 4 de `KNOWLEDGE_BASE.md`)*
+3. **Imagem Anexada — Tier List Científico de Modelos Mentais, Psicologia & Mitos (*LIFE CHANGING / EVERYDAY TOOLS / WEIRD BUT USEFUL / OVERHYPED / MYTHS*)**
+   - Calibra o filtro científico do agente: separa pilares sólidos (sono, exercício, hábitos, custo de *task switching*, falácia do planeamento, ritmos circadianos, *physiological sigh*, ilusão da profundidade explicativa) de *Overhyped* (cold plunges, jejum, nootrópicos, pop-dopamina) e **Mitos desmentidos** (21 dias, manifestação, *dopamine detox* literal, MBTI, estilos de aprendizagem, 93% linguagem corporal, *alpha wolves*). → *Sinal Máximo (integrado no Pilar 2.3 de `KNOWLEDGE_BASE.md`)*
+4. **Imagem Anexada — Tier List de Atratividade vs "Get Over It"**
+   - Reforça foco exclusivo no que é controlável (ambição/finanças, composição corporal, pele/barba cuidada, hálito, controlo emocional, cortar vícios) e descarta neuroses *looksmaxxing* (*canthal tilt*, altura média, imperfeições normais). → *Sinal Médio-Alto (integrado em «Estética & Presença», no Pilar 5.1 de `KNOWLEDGE_BASE.md`)*
